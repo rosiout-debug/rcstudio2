@@ -1,0 +1,8 @@
+{
+  "name": "RCStudio",
+  "short_name": "RCStudio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#222222"
+}
